@@ -77,25 +77,26 @@ export function Header() {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden mt-4 py-4 border-t border-gray-800">
+          <div className="md:hidden mt-4 py-4 border-t border-gray-800 animate-slide-up">
             <div className="flex flex-col space-y-4">
-              {navigation.map((item) => (
+              {navigation.map((item, index) => (
                 <Link 
                   key={item.href}
                   href={item.href}
-                  className={`transition-colors duration-300 ${
+                  className={`transition-all duration-300 transform hover:translate-x-2 ${
                     location === item.href 
                       ? 'text-white' 
                       : 'text-gray-300 hover:text-white'
                   }`}
                   onClick={() => setIsMobileMenuOpen(false)}
                   data-testid={`mobile-link-${item.label.toLowerCase()}`}
+                  style={{animationDelay: `${index * 0.1}s`}}
                 >
                   {item.label}
                 </Link>
               ))}
               <Link href="/contact" onClick={() => setIsMobileMenuOpen(false)} data-testid="mobile-link-contact">
-                <Button className="btn-primary px-6 py-2 rounded-full text-white font-medium w-full">
+                <Button className="btn-primary px-6 py-2 rounded-full text-white font-medium w-full transform hover:scale-105 transition-all duration-300" style={{animationDelay: '0.6s'}}>
                   Contact Us
                 </Button>
               </Link>
