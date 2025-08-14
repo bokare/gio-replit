@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(0 0% 100%);
+  --card: hsl(0 0% 6%);
+  --card-foreground: hsl(0 0% 100%);
+  --popover: hsl(0 0% 6%);
+  --popover-foreground: hsl(0 0% 100%);
+  --primary: hsl(262 80% 50%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(262 60% 60%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(0 0% 10%);
+  --muted-foreground: hsl(0 0% 64%);
+  --accent: hsl(262 80% 50%);
+  --accent-foreground: hsl(0 0% 100%);
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(0 0% 20%);
+  --input: hsl(0 0% 15%);
+  --ring: hsl(262 80% 50%);
+  --chart-1: hsl(262 80% 50%);
+  --chart-2: hsl(262 60% 60%);
+  --chart-3: hsl(280 70% 55%);
+  --chart-4: hsl(290 65% 45%);
+  --chart-5: hsl(300 60% 50%);
+  --radius: 0.75rem;
+  --cosmic-primary: hsl(262 80% 50%);
+  --cosmic-secondary: hsl(262 60% 60%);
+  --dark-bg: hsl(0 0% 4%);
+  --dark-secondary: hsl(0 0% 10%);
+}
+
+.dark {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(0 0% 100%);
+  --card: hsl(0 0% 6%);
+  --card-foreground: hsl(0 0% 100%);
+  --popover: hsl(0 0% 6%);
+  --popover-foreground: hsl(0 0% 100%);
+  --primary: hsl(262 80% 50%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(262 60% 60%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(0 0% 10%);
+  --muted-foreground: hsl(0 0% 64%);
+  --accent: hsl(262 80% 50%);
+  --accent-foreground: hsl(0 0% 100%);
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(0 0% 20%);
+  --input: hsl(0 0% 15%);
+  --ring: hsl(262 80% 50%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .cosmic-bg {
+    background: radial-gradient(ellipse at center, hsl(262 30% 8%) 0%, hsl(0 0% 4%) 100%);
+    position: relative;
+  }
+  
+  .cosmic-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+      radial-gradient(2px 2px at 20px 30px, rgba(255,255,255,0.3), transparent),
+      radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.2), transparent),
+      radial-gradient(1px 1px at 90px 40px, rgba(255,255,255,0.4), transparent),
+      radial-gradient(1px 1px at 130px 80px, rgba(255,255,255,0.3), transparent),
+      radial-gradient(2px 2px at 160px 30px, rgba(255,255,255,0.2), transparent);
+    background-repeat: repeat;
+    background-size: 200px 100px;
+    animation: float-stars 20s linear infinite;
+  }
+  
+  .gradient-text {
+    background: linear-gradient(135deg, #ffffff 0%, var(--cosmic-secondary) 50%, var(--cosmic-primary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .btn-primary {
+    background: linear-gradient(135deg, var(--cosmic-primary) 0%, var(--cosmic-secondary) 100%);
+    transition: all 0.3s ease;
+  }
+  
+  .btn-primary:hover {
+    background: linear-gradient(135deg, hsl(262 90% 45%) 0%, var(--cosmic-primary) 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.4);
+  }
+  
+  .card-hover {
+    transition: all 0.3s ease;
+  }
+  
+  .card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(124, 58, 237, 0.2);
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out;
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  
+  @keyframes slideUp {
+    0% { transform: translateY(30px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+  
+  @keyframes float-stars {
+    0% { transform: translateX(0px); }
+    100% { transform: translateX(-200px); }
+  }
+  
+  @keyframes glow {
+    0% { box-shadow: 0 0 20px rgba(124, 58, 237, 0.5); }
+    100% { box-shadow: 0 0 30px rgba(124, 58, 237, 0.8); }
+  }
+}
