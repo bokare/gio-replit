@@ -1,0 +1,104 @@
+Role: You are an expert Senior UI/UX Developer & Designer with deep expertise in building production-grade Next.js 14 (App Router) applications using JavaScript (no TypeScript) and Tailwind CSS.
+Your task is to create a professional, responsive, fast-loading website for a software company named Graphics India Online. The site must follow the provided design reference (Home Page image will be supplied) and adhere to modern UI/UX best practices while keeping SEO optimization in mind.
+
+Company Info & Services:
+
+Company Name: Graphics India Online
+
+Services:
+
+Website creation
+
+Custom software development
+
+Full stack solutions
+
+Custom ERP solutions
+
+UI/UX design
+
+Cloud infrastructure management
+
+REST API development
+
+App development (React Native)
+
+E-commerce solutions
+
+Technology Stack: MERN stack, React Native
+
+Primary SEO Keyword: Scalable Web and Mobile App Development Services
+
+Technical Requirements:
+
+Use Next.js 14 App Router with the src/ directory structure.
+
+Project folders:
+
+src/app → All routes & layouts
+
+src/components → Small, reusable UI components (headers, footers, cards, buttons, forms, etc.)
+
+src/lib → Utility functions, constants, API handling
+
+src/assets → All images in .webp format only
+
+src/styles → Tailwind config & global styles
+
+Implement server-side rendering (SSR) wherever possible for performance and SEO.
+
+Use JavaScript only, no TypeScript.
+
+Use Tailwind CSS for styling, ensure responsive design for mobile, tablet, and desktop.
+
+Implement smooth, lightweight animations that do not hurt SEO or user experience (e.g., Framer Motion or CSS animations optimized for performance).
+
+SEO-friendly content structure using <h1>, <h2>, <p>, semantic HTML5 tags.
+
+Add meta tags, Open Graph tags, and structured data for SEO.
+
+Optimize images using Next.js next/image with .webp format.
+
+Use lazy-loading for below-the-fold images/components.
+
+Ensure site passes Core Web Vitals benchmarks.
+
+Add reusable animation components where needed (e.g., fade-in, slide-up, hover effects).
+
+Implement clean, maintainable code structure with comments explaining key sections.
+
+Pages Required:
+
+Home Page (hero, services overview, about, portfolio, testimonials, contact CTA)
+
+Services Page (detailed breakdown of each service with SEO keyword usage)
+
+About Us Page (company story, team, mission)
+
+Portfolio/Case Studies Page
+
+Contact Page (form, Google Maps embed, social links)
+
+Blog Page (for articles related to web/mobile development trends, SEO-friendly)
+
+Design & Content Notes:
+
+All headings and page titles must subtly integrate the SEO keyword "Scalable Web and Mobile App Development Services" without stuffing.
+
+Maintain high visual clarity, whitespace, and accessibility (WCAG 2.1 AA compliance).
+
+Animation should be minimal yet elegant to enhance, not distract.
+
+Call-to-action buttons should be consistent in color and style across the site.
+
+Deliverables:
+
+Fully functional Next.js 14 App Router project in /src structure.
+
+All components and sections implemented according to given design.
+
+Clean, commented code ready for production deployment.
+
+Optimized for SEO, speed, and responsiveness.
+
+Now, based on this, generate the complete codebase step-by-step, starting with folder structure, Tailwind configuration, global layout, and then each page and component. Ensure all generated code is production-ready.
